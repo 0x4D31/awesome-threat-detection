@@ -106,6 +106,7 @@
 - [Sysmon for Linux](https://github.com/Sysinternals/SysmonForLinux)
 - [OSSEC](https://github.com/ossec/ossec-hids) - An open-source Host-based Intrusion Detection System (HIDS)
 - [WAZUH](https://github.com/wazuh/wazuh) - An open-source security platform
+- [Hostwatch](https://github.com/everythings-gonna-be-alright/Hostwatch) - Behavior-based host intrusion detection for macOS. Baselines processes, file access and connections, and links anomalies into a timeline.
 
 #### Configuration
 
