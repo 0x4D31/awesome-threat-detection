@@ -9,6 +9,7 @@
 - Threat Detection and Hunting
   - 🔨 [Tools](#tools)
     - [Detection, Alerting and Automation Platforms](#detection-alerting-and-automation-platforms)
+- [Wiretap](https://github.com/aixisstudio/Wiretap) - Cross-platform application firewall and network monitor with presence-correlation intrusion detection: outbound sensitive flows are scored against OS input-idle time, and per-process traffic-DNA drift is flagged.
     - [Endpoint Monitoring](#endpoint-monitoring)
     - [Network Monitoring](#network-monitoring)
     - [Email Monitoring](#email-monitoring)
