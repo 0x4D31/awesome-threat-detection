@@ -154,6 +154,7 @@
 - [GCP Security Analytics](https://github.com/GoogleCloudPlatform/security-analytics) - Community Security Analytics provides a set of community-driven audit & threat queries for Google Cloud.
 - [ThreatHunter-Playbook](https://github.com/OTRF/ThreatHunter-Playbook) - A community-driven, open-source project to share detection logic, adversary tradecraft and resources to make detection development more efficient.
 - [Sublime Detection Rules](https://github.com/sublime-security/sublime-rules) - Email attack detection, response, and hunting rules.
+- [acidripp.com Suricata rules](https://cybersecurity.acidripp.com/en/threat-feed/) - Suricata and Snort rules for botnet control traffic and lookups, written from malware captured by honeypots (CC BY 4.0).
 
 ## Dataset
 
