@@ -400,6 +400,7 @@
 - [TryHackMe](https://tryhackme.com) - Hands-on cyber security training through real-world scenarios.
 - 13Cubed, [Investigating Windows Endpoints](https://training.13cubed.com/investigating-windows-endpoints) by Richard Davis
 - [HackTheBox](https://academy.hackthebox.com/) - While not directly related to threat detection, the website features training modules on general security and offensive topics that can be beneficial for junior SOC analysts.
+- [Defend the Org](https://www.defendtheorg.com) - Hands-on blue team labs for alert triage, detection engineering and threat hunting.
 
 ## Labs
 
