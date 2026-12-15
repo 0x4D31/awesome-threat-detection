@@ -170,6 +170,7 @@
 - [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) - A repo of Windows event samples (EVTX) associated with ATT&CK techniques ([EVTX-ATT&CK Sheet](https://docs.google.com/spreadsheets/d/12V5T9j6Fi3JSmMpAsMwovnWqRFKzzI9l2iXS5dEsnrs/edit#gid=164587082)).
 - [Public Security Log Sharing Site](http://log-sharing.dreamhosters.com)
 - [attack_data](https://github.com/splunk/attack_data) - A repository of curated datasets from various attacks.
+- [ATT&CK Groups Enriched](https://github.com/hellocyberlab/attack-groups-enriched) - 182 MITRE ATT&CK groups enriched with attribution, motivation and targeting data, in JSON, CSV and STIX 2.1.
 
 
 
