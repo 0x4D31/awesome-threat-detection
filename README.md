@@ -106,6 +106,7 @@
 - [Sysmon for Linux](https://github.com/Sysinternals/SysmonForLinux)
 - [OSSEC](https://github.com/ossec/ossec-hids) - An open-source Host-based Intrusion Detection System (HIDS)
 - [WAZUH](https://github.com/wazuh/wazuh) - An open-source security platform
+- [BaitGuard](https://github.com/socialtommy/BaitGuard) - Open-source Windows bait-file (honeytoken) agent that uses Sysmon to detect and freeze processes reading fake credentials, real browser password stores or mass-deleting documents.
 
 #### Configuration
 
