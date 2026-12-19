@@ -400,6 +400,7 @@
 - [TryHackMe](https://tryhackme.com) - Hands-on cyber security training through real-world scenarios.
 - 13Cubed, [Investigating Windows Endpoints](https://training.13cubed.com/investigating-windows-endpoints) by Richard Davis
 - [HackTheBox](https://academy.hackthebox.com/) - While not directly related to threat detection, the website features training modules on general security and offensive topics that can be beneficial for junior SOC analysts.
+- [CTI Academy Threat Hunting Fundamentals](https://ctiacademy.io/learning-paths/threat-hunting-fundamentals) - Beginner threat hunting course that turns a CISA advisory into hypotheses and hunts them in a browser-based training SIEM with Windows, Sysmon, proxy and DNS logs. First two modules free.
 
 ## Labs
 
