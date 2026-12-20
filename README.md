@@ -42,6 +42,7 @@
 ## Tools
 
 - [NRD-db](https://github.com/StrackVibes/NRD-db) - Automatically fetches and stores newly registered domains in a Redis database.
+- [NetAPI](https://netapi.com/datasets-all-domains/) - Daily datasets of the domains registered in the last 24 hours and of all active domains for 1,400+ TLDs, with nameservers, IP, registrar and WHOIS dates.
 - [MITRE ATT&CK Navigator](https://mitre.github.io/attack-navigator/enterprise/) ([source code](https://github.com/mitre-attack/attack-navigator)) - The ATT&CK Navigator is designed to provide basic navigation and annotation of ATT&CK matrices, something that people are already doing today in tools like Excel.
 - [HELK](https://github.com/Cyb3rWard0g/HELK) - A Hunting ELK (Elasticsearch, Logstash, Kibana) with advanced analytic capabilities.
 - [DetectionLab](https://github.com/clong/DetectionLab/) - Vagrant & Packer scripts to build a lab environment complete with security tooling and logging best practices.
