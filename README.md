@@ -138,6 +138,7 @@
 - [Recog](https://github.com/rapid7/recog) - A framework for identifying products, services, operating systems, and hardware by matching fingerprints against data returned from various network probes
 - [Hfinger](https://github.com/CERT-Polska/hfinger) - Fingerprinting HTTP requests
 - [JARM](https://github.com/salesforce/jarm) - An active Transport Layer Security (TLS) server fingerprinting tool.
+- [NyxGuard](https://platform.nyxsynth.com/nyxguard) - Free live TLS and post-quantum readiness scanner that inspects domain X.509 certificates and cipher suites and exports CycloneDX 1.6 CBOM JSON.
 
 ### Email Monitoring
 
