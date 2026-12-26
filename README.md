@@ -217,6 +217,7 @@
 - [A Research-Driven process applied to Threat Detection Engineering Inputs](https://ateixei.medium.com/a-research-driven-process-applied-to-threat-detection-engineering-inputs-1b7e6fe0412b).
 - [Investigation Scenario](https://twitter.com/search?q=%23InvestigationPath%20from%3Achrissanders88&f=live) tweets by Chris Sanders
 - [Oh My Malware](https://ohmymalware.com) - A video series focused on malware execution and investigations using Elastic Security.
+- [CVE-2026-145705 (iis2bleed) detection and root cause](https://ahmedmemon.io/posts/iis2bleed-cve-2026-145705/) - Analysis of the http.sys stale range slot that leaks web.config and the IIS machineKey, with copy-paste detection rules.
 
 ### Frameworks
 
