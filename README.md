@@ -217,6 +217,7 @@
 - [A Research-Driven process applied to Threat Detection Engineering Inputs](https://ateixei.medium.com/a-research-driven-process-applied-to-threat-detection-engineering-inputs-1b7e6fe0412b).
 - [Investigation Scenario](https://twitter.com/search?q=%23InvestigationPath%20from%3Achrissanders88&f=live) tweets by Chris Sanders
 - [Oh My Malware](https://ohmymalware.com) - A video series focused on malware execution and investigations using Elastic Security.
+- [A 60-line eBPF getdents64 hook hides a process from ps and pgrep](https://ahmedmemon.io/posts/ebpf-process-hider-getdents64/) - A minimal eBPF process hider built on getdents64 tracepoints, with bpftool and boot-inventory guidance for detecting it.
 
 ### Frameworks
 
