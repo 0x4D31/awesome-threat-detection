@@ -217,6 +217,7 @@
 - [A Research-Driven process applied to Threat Detection Engineering Inputs](https://ateixei.medium.com/a-research-driven-process-applied-to-threat-detection-engineering-inputs-1b7e6fe0412b).
 - [Investigation Scenario](https://twitter.com/search?q=%23InvestigationPath%20from%3Achrissanders88&f=live) tweets by Chris Sanders
 - [Oh My Malware](https://ohmymalware.com) - A video series focused on malware execution and investigations using Elastic Security.
+- [An eBPF execve sensor and its blind spots](https://ahmedmemon.io/posts/hands-on-ebpf-for-security-execve-sensor/) - A CO-RE libbpf execve sensor in under 100 lines of BPF C, covering execveat and argv truncation blind spots plus an eBPF detection checklist.
 
 ### Frameworks
 
