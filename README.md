@@ -154,6 +154,7 @@
 - [GCP Security Analytics](https://github.com/GoogleCloudPlatform/security-analytics) - Community Security Analytics provides a set of community-driven audit & threat queries for Google Cloud.
 - [ThreatHunter-Playbook](https://github.com/OTRF/ThreatHunter-Playbook) - A community-driven, open-source project to share detection logic, adversary tradecraft and resources to make detection development more efficient.
 - [Sublime Detection Rules](https://github.com/sublime-security/sublime-rules) - Email attack detection, response, and hunting rules.
+- [remmap-sigma-rules](https://github.com/remmapai/remmap-sigma-rules) - Open-source Sigma 2.0 detection rule pack for AI agent and MCP runtime abuse, CI/CD supply-chain tampering, container and Kubernetes attacks, DNS and BGP anomalies, and cloud credential theft, validated with pySigma for Splunk, Elastic, and Microsoft Sentinel.
 
 ## Dataset
 
