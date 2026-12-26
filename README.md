@@ -217,6 +217,7 @@
 - [A Research-Driven process applied to Threat Detection Engineering Inputs](https://ateixei.medium.com/a-research-driven-process-applied-to-threat-detection-engineering-inputs-1b7e6fe0412b).
 - [Investigation Scenario](https://twitter.com/search?q=%23InvestigationPath%20from%3Achrissanders88&f=live) tweets by Chris Sanders
 - [Oh My Malware](https://ohmymalware.com) - A video series focused on malware execution and investigations using Elastic Security.
+- [CVE-2021-41773 detection rules from the patch diff](https://ahmedmemon.io/posts/from-cve-2021-41773-to-snort-signature/) - Snort, Suricata, and Sigma rules derived from the CVE-2021-41773 patch, with a 25-request test log (17 of 17 attacks caught, 0 benign alerts).
 
 ### Frameworks
 
