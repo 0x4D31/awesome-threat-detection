@@ -217,6 +217,7 @@
 - [A Research-Driven process applied to Threat Detection Engineering Inputs](https://ateixei.medium.com/a-research-driven-process-applied-to-threat-detection-engineering-inputs-1b7e6fe0412b).
 - [Investigation Scenario](https://twitter.com/search?q=%23InvestigationPath%20from%3Achrissanders88&f=live) tweets by Chris Sanders
 - [Oh My Malware](https://ohmymalware.com) - A video series focused on malware execution and investigations using Elastic Security.
+- [NemesIIS Autohunt makes every infected IIS server the next scanner](https://ahmedmemon.io/posts/nemesiis-autohunt-worm/) - Analysis of the NemesIIS Autohunt worm with Sigma and KQL rules for its process names, account, and DNS activity.
 
 ### Frameworks
 
